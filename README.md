@@ -30,5 +30,6 @@
    git clone [https://github.com/IamNotReal12/customtkinter-contact-cards.git](https://github.com/IamNotReal12/customtkinter-contact-cards.git)
 2.pip install customtkinter   
 3.pip install customtkinter CTkColorPicker
+
 4.python agenda_contactos.py
    
